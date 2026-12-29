@@ -48,7 +48,7 @@ python -m unittest discover -s tests
 
 Expected result: a fixture theHarvester email/host hit is flattened into a normalized record and the output is JSON-serializable. No credentials, network calls, or theHarvester binary are required. This does not run a reconnaissance job or contact any passive data source. Live-tool patterns remain planned; do not treat the fixture output as a real finding.
 
-## Patterns
+## Examples / Patterns
 
 One offline pattern is runnable now. It uses bundled fixture data; no credentials, network calls, or upstream binaries are required.
 

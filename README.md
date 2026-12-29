@@ -78,16 +78,6 @@ python -m unittest discover -s tests
 
 The pattern contains original MIT code only; the upstream tool keeps its own license and is not bundled here.
 
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [amass-cookbook](https://github.com/ZQM-Computing/amass-cookbook) — Passive subdomain enumeration and graph output
-- [spiderfoot-cookbook](https://github.com/ZQM-Computing/spiderfoot-cookbook) — Passive OSINT automation as a service
-- [scrapy-cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) — Polite web scraping spiders, pipelines, and exports
-
 ## Validation
 
 The repository has no GitHub Actions workflow. The documented local standard-library tests cover the offline fixture transformation and JSON serialization only. They do not install or execute theHarvester 4.11.1, contact crt.sh or other passive sources, validate live result completeness, or verify fleet deployment. The historical passive crt.sh demo against zqmlabs.com is a separate fleet observation and is not reproduced by this offline pattern.
@@ -114,9 +104,19 @@ Limit live research to domains and assets you own or are explicitly authorized t
 - **Web extraction:** [Scrapy cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) covers permitted site scraping and structured exports; it is a distinct workflow.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [amass-cookbook](https://github.com/ZQM-Computing/amass-cookbook) — Passive subdomain enumeration and graph output
+- [spiderfoot-cookbook](https://github.com/ZQM-Computing/spiderfoot-cookbook) — Passive OSINT automation as a service
+- [scrapy-cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) — Polite web scraping spiders, pipelines, and exports
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet tool is theHarvester 4.11.1, installed from source/tag checkout rather than the unrelated PyPI 0.0.1 stub. The offline pattern uses Python's standard library and does not require the upstream tool. Revalidate the source tag and passive-source behavior before adding any live pattern.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 

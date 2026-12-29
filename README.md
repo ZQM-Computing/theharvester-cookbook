@@ -21,7 +21,7 @@ A **theHarvester cookbook** for passive reconnaissance from public sources. Patt
 
 **What it contributes:** Part of the ZQM Computing geospatial portfolio. The umbrella index for the series is [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
-**Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
+**Standing:** This repository has no GitHub Actions workflow. The documented local standard-library tests cover the offline fixture transformation and JSON serialization only; they do not execute theHarvester, contact passive data sources, or validate live reconnaissance results.
 
 ## Who this is for
 

@@ -29,6 +29,10 @@ A **theHarvester cookbook** for passive reconnaissance from public sources. Patt
 
 OSINT practitioners who enumerate domains, emails, and hosts passively.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.

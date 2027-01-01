@@ -33,6 +33,8 @@ OSINT practitioners who enumerate domains, emails, and hosts passively.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+For the defensive operating pattern, see [Public-source exposure review with theHarvester](docs/public-source-exposure-review.md).
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
